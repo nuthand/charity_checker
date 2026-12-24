@@ -20,7 +20,7 @@ Daarnaast helpt dit je om verkopers te herkennen die misbruik maken van het goed
 
 | Sensor | Wat | Bron |
 |---|---|---|
-| `sensor.charity_checker_1234ab_werving` | Wie er donateurs werft in je buurt (vaak met een tablet/direct inschrijven) | [Wervingsrooster](https://wervingsrooster.cbf.nl/) |
+| `sensor.charity_checker_1234ab_werving` | Wie er donateurs werft in je buurt (vaak met een tablet / direct&nbsp;inschrijven) | [Wervingsrooster](https://wervingsrooster.cbf.nl/) |
 | `sensor.charity_checker_1234ab_collecte` | Wie er collecteert in je gemeente | [Collecterooster](https://cbf.nl/collecterooster) |
 
 De waarde is:
