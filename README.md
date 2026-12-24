@@ -8,12 +8,13 @@ Belangrijkste toepassingen:
 
 1. Weten of je al geld klaar kunt leggen voor de vriendelijke collecterende buren, of
 2. Uitzoeken of er een verkooppraatje van een fondsenwerver aan zit te komen.
+3. Illegale collecteurs herkennen.
 
 De fondsenwervers zijn er enkel op uit om je gegevens te verzamelen en je voor een herhalende betaling aan te melden (gegevens achterlaten, inschrijven op een tablet etc.). Een groot deel van de verzamelde donaties gaat daar naar hun kosten.
 
 Daarnaast helpt dit je om verkopers te herkennen die misbruik maken van het goede doel. Zo zijn er regelmatig illegale collecteurs actief die spullen verkopen. Ook voor zulke verkoop is meestal een vergunning nodig.
 
-> Dit is een onofficieel project. Het is niet verbonden aan of goedgekeurd door het CBF. De gegevens komen van de website van het CBF; aan de sensoren kun je geen rechten ontlenen. Twijfel je aan iemand aan de deur? Kijk dan op [cbf.nl](https://cbf.nl/doneren-wie-is-er-aan-de-deur).
+> Dit is een onofficieel project. Het is niet verbonden aan of goedgekeurd door het CBF. De gegevens komen van de website van het CBF.
 
 ## Sensoren
 
@@ -77,7 +78,12 @@ actions:
 
 ## Privacy
 
-De postcode gaat alleen naar de website van het CBF. In logboeken kunnen je postcode (ook in de namen van de sensoren) en je buurtcode staan. Een [issue](https://github.com/nuthand/charity_checker/issues) is openbaar, dus haal je postcode weg voordat je een logboek deelt. De buurtcode kun je laten staan: die geldt voor een hele buurt, niet voor je adres.
+Je postcode, buurtcode en gemeente gaan alleen naar de website van het CBF.
+
+Een aangemeld [issue](https://github.com/nuthand/charity_checker/issues) is openbaar. Let daarom op wat je deelt:
+
+- **Diagnostische gegevens:** hierin worden je postcode, buurtcode en gemeente weggelaten of vervangen door `***`. Kijk het bestand voor de zekerheid even na: de naam van je buurt kan er nog in staan als het CBF die op een onverwachte plek zet. Home Assistant voegt zelf ook je versie en een lijst van je andere aangepaste integraties toe.
+- **Logboeken:** hierin kunnen je postcode (ook in de namen van de sensoren) en je buurtcode staan. Haal je postcode weg voordat je een logboek deelt. De buurtcode kun je laten staan: die geldt voor een hele buurt, niet voor je adres.
 
 ## Licentie
 
