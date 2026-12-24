@@ -1,0 +1,5 @@
+# These versions belong together. Update them together: the test plugin says which
+# Home Assistant version it needs, and that version has its own constraints file.
+-c https://raw.githubusercontent.com/home-assistant/core/2026.10.4/homeassistant/package_constraints.txt
+pytest-homeassistant-custom-component==0.13.375
+lxml>=4.9.0

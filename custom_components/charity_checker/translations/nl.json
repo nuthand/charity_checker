@@ -1,0 +1,63 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Charity Checker",
+        "description": "Zie welke goede doelen deze week bij je kunnen aanbellen, om donateurs te werven of te collecteren.",
+        "data": {
+          "postal_code": "Postcode",
+          "gemeente": "Gemeente"
+        },
+        "data_description": {
+          "postal_code": "Je postcode, bijvoorbeeld 1234AB",
+          "gemeente": "Wordt gebruikt voor de collectes in je gemeente"
+        }
+      }
+    },
+    "error": {
+      "postal_code_required": "Postcode is verplicht",
+      "invalid_postal_code": "Ongeldige postcode. Gebruik het formaat 1234AB",
+      "postal_code_unknown": "Het CBF kent deze postcode niet",
+      "cannot_connect": "De website van het CBF is niet bereikbaar. Probeer het later opnieuw"
+    },
+    "abort": {
+      "already_configured": "Deze postcode is al geconfigureerd"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Instellingen van Charity Checker",
+        "description": "Wijzig je postcode, je gemeente of het tijdstip van de eerste vernieuwing.",
+        "data": {
+          "postal_code": "Postcode",
+          "gemeente": "Gemeente",
+          "update_time": "Eerste vernieuwing van de dag"
+        },
+        "data_description": {
+          "postal_code": "Je postcode, bijvoorbeeld 1234AB",
+          "gemeente": "Wordt gebruikt voor de collectes in je gemeente",
+          "update_time": "Daarna worden de gegevens elke 4 uur vernieuwd, tot ongeveer 18:00. Bijvoorbeeld: 08:00, 12:00 en 16:00. Om de website van het CBF te ontlasten, begint elke vernieuwing maximaal 30 minuten later dan dit tijdstip."
+        }
+      }
+    },
+    "error": {
+      "postal_code_required": "Postcode is verplicht",
+      "invalid_postal_code": "Ongeldige postcode. Gebruik het formaat 1234AB",
+      "postal_code_unknown": "Het CBF kent deze postcode niet",
+      "cannot_connect": "De website van het CBF is niet bereikbaar. Probeer het later opnieuw",
+      "postal_code_in_use": "Deze postcode is al geconfigureerd",
+      "invalid_update_time": "Ongeldige tijd. Gebruik het formaat UU:MM"
+    }
+  },
+  "issues": {
+    "page_changed": {
+      "title": "De website van het CBF is waarschijnlijk veranderd",
+      "description": "Charity Checker kan de website van het CBF bereiken, maar begrijpt de pagina voor {roster} al 2 dagen niet. Daarom is deze sensor niet beschikbaar.\n\nKijk of er een update van Charity Checker is. Is die er niet, meld het dan op GitHub, het liefst met het bestand met diagnostische gegevens van de integratie. Deze melding verdwijnt vanzelf zodra de pagina weer wordt begrepen."
+    },
+    "gemeente_unknown": {
+      "title": "Het CBF herkent je gemeente niet",
+      "description": "De website van het CBF herkent je gemeente al 2 dagen niet. Misschien heeft je gemeente een nieuwe naam of is die samengevoegd. {roster} toont nu alleen landelijke collectes, geen lokale.\n\nKijk of er een update van Charity Checker is en kies daarna je gemeente opnieuw bij de instellingen (het tandwiel). Staat je gemeente niet in de lijst, meld het dan op GitHub. Deze melding verdwijnt vanzelf zodra de gemeente weer wordt herkend."
+    }
+  }
+}

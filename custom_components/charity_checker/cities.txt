@@ -1,0 +1,342 @@
+s-gravenhage|'s-Gravenhage
+s-hertogenbosch|'s-Hertogenbosch
+aa-en-hunze|Aa en Hunze
+aalsmeer|Aalsmeer
+aalten|Aalten
+achtkarspelen|Achtkarspelen
+alblasserdam|Alblasserdam
+albrandswaard|Albrandswaard
+alkmaar|Alkmaar
+almelo|Almelo
+almere|Almere
+alphen-chaam|Alphen-Chaam
+alphen-aan-den-rijn|Alphen aan den Rijn
+altena|Altena
+ameland|Ameland
+amersfoort|Amersfoort
+amstelveen|Amstelveen
+amsterdam|Amsterdam
+apeldoorn|Apeldoorn
+arnhem|Arnhem
+assen|Assen
+asten|Asten
+baarle-nassau|Baarle-Nassau
+baarn|Baarn
+barendrecht|Barendrecht
+barneveld|Barneveld
+beek-l|Beek (L.)
+beekdaelen|Beekdaelen
+beesel|Beesel
+bergeijk|Bergeijk
+bergen-l|Bergen (L.)
+bergen-nh|Bergen (NH.)
+berg-en-dal|Berg en Dal
+bergen-op-zoom|Bergen op Zoom
+berkelland|Berkelland
+bernheze|Bernheze
+best|Best
+beuningen|Beuningen
+beverwijk|Beverwijk
+bladel|Bladel
+blaricum|Blaricum
+bloemendaal|Bloemendaal
+bodegraven-reeuwijk|Bodegraven-Reeuwijk
+boekel|Boekel
+borger-odoorn|Borger-Odoorn
+borne|Borne
+borsele|Borsele
+boxtel|Boxtel
+breda|Breda
+bronckhorst|Bronckhorst
+brummen|Brummen
+brunssum|Brunssum
+bunnik|Bunnik
+bunschoten|Bunschoten
+buren|Buren
+capelle-aan-den-ijssel|Capelle aan den IJssel
+castricum|Castricum
+coevorden|Coevorden
+cranendonck|Cranendonck
+culemborg|Culemborg
+dalfsen|Dalfsen
+dantumadiel|Dantumadiel
+de-bilt|De Bilt
+de-fryske-marren|De Fryske Marren
+delft|Delft
+den-helder|Den Helder
+de-ronde-venen|De Ronde Venen
+deurne|Deurne
+deventer|Deventer
+de-wolden|De Wolden
+diemen|Diemen
+dijk-en-waard|Dijk en Waard
+dinkelland|Dinkelland
+doesburg|Doesburg
+doetinchem|Doetinchem
+dongen|Dongen
+dordrecht|Dordrecht
+drechterland|Drechterland
+drimmelen|Drimmelen
+dronten|Dronten
+druten|Druten
+duiven|Duiven
+echt-susteren|Echt-Susteren
+edam-volendam|Edam-Volendam
+ede|Ede
+eemnes|Eemnes
+eemsdelta|Eemsdelta
+eersel|Eersel
+eijsden-margraten|Eijsden-Margraten
+eindhoven|Eindhoven
+elburg|Elburg
+emmen|Emmen
+enkhuizen|Enkhuizen
+enschede|Enschede
+epe|Epe
+ermelo|Ermelo
+etten-leur|Etten-Leur
+geertruidenberg|Geertruidenberg
+geldrop-mierlo|Geldrop-Mierlo
+gemert-bakel|Gemert-Bakel
+gennep|Gennep
+gilze-en-rijen|Gilze en Rijen
+goeree-overflakkee|Goeree-Overflakkee
+goes|Goes
+goirle|Goirle
+gooise-meren|Gooise Meren
+gorinchem|Gorinchem
+gouda|Gouda
+groningen|Groningen
+gulpen-wittem|Gulpen-Wittem
+haaksbergen|Haaksbergen
+haarlem|Haarlem
+haarlemmermeer|Haarlemmermeer
+halderberge|Halderberge
+hardenberg|Hardenberg
+harderwijk|Harderwijk
+hardinxveld-giessendam|Hardinxveld-Giessendam
+harlingen|Harlingen
+hattem|Hattem
+heemskerk|Heemskerk
+heemstede|Heemstede
+heerde|Heerde
+heerenveen|Heerenveen
+heerlen|Heerlen
+heeze-leende|Heeze-Leende
+heiloo|Heiloo
+hellendoorn|Hellendoorn
+helmond|Helmond
+hendrik-ido-ambacht|Hendrik-Ido-Ambacht
+hengelo-o|Hengelo (O.)
+het-hogeland|Het Hogeland
+heumen|Heumen
+heusden|Heusden
+hillegom|Hillegom
+hilvarenbeek|Hilvarenbeek
+hilversum|Hilversum
+hoeksche-waard|Hoeksche Waard
+hof-van-twente|Hof van Twente
+hollands-kroon|Hollands Kroon
+hoogeveen|Hoogeveen
+hoorn|Hoorn
+horst-aan-de-maas|Horst aan de Maas
+houten|Houten
+huizen|Huizen
+hulst|Hulst
+ijsselstein|IJsselstein
+kaag-en-braassem|Kaag en Braassem
+kampen|Kampen
+kapelle|Kapelle
+katwijk|Katwijk
+kerkrade|Kerkrade
+koggenland|Koggenland
+krimpen-aan-den-ijssel|Krimpen aan den IJssel
+krimpenerwaard|Krimpenerwaard
+laarbeek|Laarbeek
+landgraaf|Landgraaf
+landsmeer|Landsmeer
+land-van-cuijk|Land van Cuijk
+lansingerland|Lansingerland
+laren-nh|Laren (NH.)
+leeuwarden|Leeuwarden
+leiden|Leiden
+leiderdorp|Leiderdorp
+leidschendam-voorburg|Leidschendam-Voorburg
+lelystad|Lelystad
+leudal|Leudal
+leusden|Leusden
+lingewaard|Lingewaard
+lisse|Lisse
+lochem|Lochem
+loon-op-zand|Loon op Zand
+lopik|Lopik
+losser|Losser
+maasdriel|Maasdriel
+maasgouw|Maasgouw
+maashorst|Maashorst
+maassluis|Maassluis
+maastricht|Maastricht
+medemblik|Medemblik
+meerssen|Meerssen
+meierijstad|Meierijstad
+meppel|Meppel
+middelburg|Middelburg
+midden-delfland|Midden-Delfland
+midden-drenthe|Midden-Drenthe
+midden-groningen|Midden-Groningen
+moerdijk|Moerdijk
+molenlanden|Molenlanden
+montferland|Montferland
+montfoort|Montfoort
+mook-en-middelaar|Mook en Middelaar
+neder-betuwe|Neder-Betuwe
+nederweert|Nederweert
+nieuwegein|Nieuwegein
+nieuwkoop|Nieuwkoop
+nijkerk|Nijkerk
+nijmegen|Nijmegen
+nissewaard|Nissewaard
+noardeast-fryslan|Noardeast-Fryslân
+noord-beveland|Noord-Beveland
+noordenveld|Noordenveld
+noordoostpolder|Noordoostpolder
+noordwijk|Noordwijk
+nuenen-gerwen-en-nederwetten|Nuenen, Gerwen en Nederwetten
+nunspeet|Nunspeet
+oegstgeest|Oegstgeest
+oirschot|Oirschot
+oisterwijk|Oisterwijk
+oldambt|Oldambt
+oldebroek|Oldebroek
+oldenzaal|Oldenzaal
+olst-wijhe|Olst-Wijhe
+ommen|Ommen
+oosterhout|Oosterhout
+oost-gelre|Oost Gelre
+ooststellingwerf|Ooststellingwerf
+oostzaan|Oostzaan
+opmeer|Opmeer
+opsterland|Opsterland
+oss|Oss
+oude-ijsselstreek|Oude IJsselstreek
+ouder-amstel|Ouder-Amstel
+oudewater|Oudewater
+overbetuwe|Overbetuwe
+papendrecht|Papendrecht
+peel-en-maas|Peel en Maas
+pekela|Pekela
+pijnacker-nootdorp|Pijnacker-Nootdorp
+purmerend|Purmerend
+putten|Putten
+raalte|Raalte
+reimerswaal|Reimerswaal
+renkum|Renkum
+renswoude|Renswoude
+reusel-de-mierden|Reusel-De Mierden
+rheden|Rheden
+rhenen|Rhenen
+ridderkerk|Ridderkerk
+rijssen-holten|Rijssen-Holten
+rijswijk-zh|Rijswijk (ZH.)
+roerdalen|Roerdalen
+roermond|Roermond
+roosendaal|Roosendaal
+rotterdam|Rotterdam
+rozendaal|Rozendaal
+rucphen|Rucphen
+schagen|Schagen
+scherpenzeel|Scherpenzeel
+schiedam|Schiedam
+schiermonnikoog|Schiermonnikoog
+schouwen-duiveland|Schouwen-Duiveland
+simpelveld|Simpelveld
+sint-michielsgestel|Sint-Michielsgestel
+sittard-geleen|Sittard-Geleen
+sliedrecht|Sliedrecht
+sluis|Sluis
+smallingerland|Smallingerland
+soest|Soest
+someren|Someren
+son-en-breugel|Son en Breugel
+stadskanaal|Stadskanaal
+staphorst|Staphorst
+stede-broec|Stede Broec
+steenbergen|Steenbergen
+steenwijkerland|Steenwijkerland
+stein-l|Stein (L.)
+stichtse-vecht|Stichtse Vecht
+sudwest-fryslan|Súdwest-Fryslân
+terneuzen|Terneuzen
+terschelling|Terschelling
+texel|Texel
+teylingen|Teylingen
+tholen|Tholen
+tiel|Tiel
+tilburg|Tilburg
+tubbergen|Tubbergen
+twenterand|Twenterand
+tynaarlo|Tynaarlo
+tytsjerksteradiel|Tytsjerksteradiel
+uitgeest|Uitgeest
+uithoorn|Uithoorn
+urk|Urk
+utrecht|Utrecht
+utrechtse-heuvelrug|Utrechtse Heuvelrug
+vaals|Vaals
+valkenburg-aan-de-geul|Valkenburg aan de Geul
+valkenswaard|Valkenswaard
+veendam|Veendam
+veenendaal|Veenendaal
+veere|Veere
+veldhoven|Veldhoven
+velsen|Velsen
+venlo|Venlo
+venray|Venray
+vijfheerenlanden|Vijfheerenlanden
+vlaardingen|Vlaardingen
+vlieland|Vlieland
+vlissingen|Vlissingen
+voerendaal|Voerendaal
+voorne-aan-zee|Voorne aan Zee
+voorschoten|Voorschoten
+voorst|Voorst
+vught|Vught
+waadhoeke|Waadhoeke
+waalre|Waalre
+waalwijk|Waalwijk
+waddinxveen|Waddinxveen
+wageningen|Wageningen
+wassenaar|Wassenaar
+waterland|Waterland
+weert|Weert
+west-betuwe|West Betuwe
+westerkwartier|Westerkwartier
+westerveld|Westerveld
+westervoort|Westervoort
+westerwolde|Westerwolde
+westland|Westland
+west-maas-en-waal|West Maas en Waal
+weststellingwerf|Weststellingwerf
+wierden|Wierden
+wijchen|Wijchen
+wijdemeren|Wijdemeren
+wijk-bij-duurstede|Wijk bij Duurstede
+winterswijk|Winterswijk
+woensdrecht|Woensdrecht
+woerden|Woerden
+wormerland|Wormerland
+woudenberg|Woudenberg
+zaanstad|Zaanstad
+zaltbommel|Zaltbommel
+zandvoort|Zandvoort
+zeewolde|Zeewolde
+zeist|Zeist
+zevenaar|Zevenaar
+zoetermeer|Zoetermeer
+zoeterwoude|Zoeterwoude
+zuidplas|Zuidplas
+zundert|Zundert
+zutphen|Zutphen
+zwartewaterland|Zwartewaterland
+zwijndrecht|Zwijndrecht
+zwolle|Zwolle

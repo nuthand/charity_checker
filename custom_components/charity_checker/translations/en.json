@@ -1,0 +1,63 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Charity Checker",
+        "description": "See which charities may ring your doorbell this week, to recruit donors or to collect money.",
+        "data": {
+          "postal_code": "Postal code",
+          "gemeente": "Municipality"
+        },
+        "data_description": {
+          "postal_code": "Your Dutch postal code, for example 1234AB",
+          "gemeente": "Used for the door-to-door collections in your municipality"
+        }
+      }
+    },
+    "error": {
+      "postal_code_required": "Postal code is required",
+      "invalid_postal_code": "Invalid postal code. Use the format 1234AB",
+      "postal_code_unknown": "The CBF does not know this postal code",
+      "cannot_connect": "The CBF website cannot be reached. Try again later"
+    },
+    "abort": {
+      "already_configured": "This postal code is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Charity Checker settings",
+        "description": "Change your postal code, municipality or the time of the first refresh.",
+        "data": {
+          "postal_code": "Postal code",
+          "gemeente": "Municipality",
+          "update_time": "First refresh of the day"
+        },
+        "data_description": {
+          "postal_code": "Your Dutch postal code, for example 1234AB",
+          "gemeente": "Used for the door-to-door collections in your municipality",
+          "update_time": "After this, the data is refreshed every 4 hours, until about 18:00. For example: 08:00, 12:00 and 16:00. To spread the load on the CBF website, every refresh takes place up to 30 minutes later than this."
+        }
+      }
+    },
+    "error": {
+      "postal_code_required": "Postal code is required",
+      "invalid_postal_code": "Invalid postal code. Use the format 1234AB",
+      "postal_code_unknown": "The CBF does not know this postal code",
+      "cannot_connect": "The CBF website cannot be reached. Try again later",
+      "postal_code_in_use": "This postal code is already configured",
+      "invalid_update_time": "Invalid time. Use the format HH:MM"
+    }
+  },
+  "issues": {
+    "page_changed": {
+      "title": "The CBF website has probably changed",
+      "description": "Charity Checker can reach the CBF website, but has not understood the page for {roster} for 2 days. That is why this sensor is unavailable.\n\nCheck if there is an update of Charity Checker. If not, please report it on GitHub, if possible with the diagnostics file of the integration. This notice disappears by itself when the page is understood again."
+    },
+    "gemeente_unknown": {
+      "title": "The CBF does not recognise your municipality",
+      "description": "The CBF website has not recognised your municipality for 2 days. It may have been renamed or merged. {roster} now only shows national collections, no local ones.\n\nCheck if there is an update of Charity Checker, and then select your municipality again in its options (the cogwheel). If your municipality is not in the list, please report it on GitHub. This notice disappears by itself when the municipality is recognised again."
+    }
+  }
+}
