@@ -34,7 +34,7 @@ Het attribuut `status` is `reserved`, `none_known` of `free_period` (vrij period
 
 ## Installeren
 
-1. Ga naar **Instellingen > Marketplace**, kies de optie om een repository via een link toe te voegen (**Add from link**) en vul `https://github.com/nuthand/charity_checker` in. Home Assistant vraagt je hiervoor eenmalig om in te loggen bij GitHub.
+1. Ga naar **Instellingen > Marketplace**, kies de optie om een repository via een link toe te voegen (**Add from link**) en vul `https://github.com/nuthand/charity_checker` in.
 2. Installeer **Charity Checker** en herstart Home Assistant.
 3. Ga naar **Instellingen > Apparaten & diensten > Integratie toevoegen** en kies **Charity Checker**.
 4. Vul je postcode in en kies je gemeente.
