@@ -10,9 +10,9 @@ Belangrijkste toepassingen:
 2. Uitzoeken of er een verkooppraatje van een fondsenwerver aan zit te komen.
 3. Mogelijk illegale collecteurs herkennen.
 
-De fondsenwervers zijn er enkel op uit om je gegevens te verzamelen en je voor een herhalende betaling aan te melden (gegevens achterlaten, inschrijven op een tablet etc.). Een groot deel van de verzamelde donaties gaat daar naar hun kosten.
+Fondsenwervers zijn er om je gegevens te verzamelen en je voor een herhalende betaling aan te melden (gegevens achterlaten, inschrijven op een tablet etc.). Een groot deel van de verzamelde donaties gaat daar naar hun kosten.
 
-Daarnaast helpt dit je om verkopers te herkennen die misbruik maken van het goede doel. Zo zijn er regelmatig illegale collecteurs actief die spullen verkopen. Ook voor zulke verkoop is meestal een vergunning nodig.
+Daarnaast helpt deze tool je om verkopers te herkennen die misbruik maken van het goede doel. Zo zijn er regelmatig illegale collecteurs actief die spullen verkopen. Ook voor zulke verkoop is meestal een vergunning nodig.
 
 > Dit is een onofficieel project. Het is niet verbonden aan of goedgekeurd door het CBF. De gegevens komen van de website van het CBF en kunnen onvolledig zijn.
 
